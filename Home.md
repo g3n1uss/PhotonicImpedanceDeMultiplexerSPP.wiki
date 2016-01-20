@@ -2,10 +2,14 @@ Welcome to the OpticalDeMultiplexerSPP wiki!
 
 # Introduction
 
+### What is this project?
+
 In this project we design the optical [demultiplexer](https://en.wikipedia.org/wiki/Multiplexer), device that takes a single light beam as input, splits it in several (known number of) beams each having some specific (desired) energy. The multiplexer solves the inverse and much easier problem - it takes many beams, sum up the energy producing a single outgoing beam.
 
 You might say :"Wait, but we already have many electronic plexors, why do we need a new one?" The answer is the following. All electronic devices (as it obvious from the adjective) use electrons as carries, which is associated with huge [heat losses](https://en.wikipedia.org/wiki/Joule_heating). On the other hand, if we manage to replace electrons with photons, it would result in eliminating all these heat losses. Sounds so simple, then why do we still use all this "old" electronics? Well, photons do not interact with each other, so it is difficult to control them. And that is why we need some kind of mediator allowing us to gain control over electrons.
 
 By the way, the whole idea of using photons instead of electrons is more-less unified in the task of building [an optical computer](https://en.wikipedia.org/wiki/Optical_computing), which would drastically speed up all the computations.
+
+### What is SPP?
 
 Now let's return to the question of gaining control over photons.  One of possible candidates to do so are so-called [Surface Plasmon Polaritons](https://en.wikipedia.org/wiki/Surface_plasmon_polariton). These are waves propagating along metal-insulator interface. The range of possible applications is huge - from constructing [invisibility cloaks](https://books.google.com/books?id=oLbtAwAAQBAJ&pg=PA15&lpg=PA15&dq=invisibility+cloak+surface+plasmon+polariton&source=bl&ots=ZtD5xR-rpI&sig=1JIM440SSQQ0LIa4ptktURR7wfI&hl=en&sa=X&ved=0ahUKEwjc-N3CpbnKAhXI1R4KHX6oBz0Q6AEIIjAA#v=onepage&q=invisibility%20cloak%20surface%20plasmon%20polariton&f=false) to designing [optical data storages](http://www.nature.com/nature/journal/v424/n6950/full/nature01937.html).
