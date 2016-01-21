@@ -25,5 +25,6 @@ The geometry of the problem is presented on the following picture.
 The incident wave `k` falls at the angle `theta` on the impedance grating with a reciprocal lattice vector `g`. The surface plasmon polariton will be excited if `k_t+r g=q_{SPP}~k`. If it happens we observe the SPP 
 resonance. Next one can totally suppress the reflection and then re-emit the wave on the other side of a film (invisibility clock :)) or re-radiate SPP on the same side while controlling each of the diffracted spectra. 
 
-If you think that this is diffraction, you are right, but not a simple regular one - the resonance diffraction. This one has its own theory and rules. Finding the diffracted spectra while knowing the incoming one is the standard diffraction problem. On the other hand, we want to find the properties of the surface (impedance grating) realizing a given energy distribution in outgoing waves. This is called the inverse diffraction problem, so yes the whole project is basincally solving the inverse resonance diffraction problem.
+If you think that this is diffraction, you are right, but not a simple regular one - the resonance diffraction. This one has its own theory and rules. Finding the diffracted spectra while knowing the incoming one is the standard diffraction problem. On the other hand, we want to find the properties of the surface (impedance grating) realizing a given energy distribution in outgoing waves. This is called the inverse diffraction problem, so yes the whole project is basically solving the inverse resonance diffraction problem.
 
+WRITE MORE
