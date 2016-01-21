@@ -2,7 +2,7 @@ Welcome to the OpticalDeMultiplexerSPP wiki!
 
 # Introduction
 
-### What is this project?
+### What is this project about?
 
 In this project we design the optical [demultiplexer](https://en.wikipedia.org/wiki/Multiplexer), device that takes a single light beam as input, splits it in several (known number of) beams each having some specific (desired) energy. The multiplexer solves the inverse and much easier problem - it takes many beams, sum up the energy producing a single outgoing beam.
 
@@ -14,6 +14,12 @@ By the way, the whole idea of using photons instead of electrons is more-less un
 
 Now let's return to the question of gaining control over photons.  One of possible candidates to do so are so-called [Surface Plasmon Polaritons](https://en.wikipedia.org/wiki/Surface_plasmon_polariton). These are waves propagating along metal-insulator interface. The range of possible applications is huge - from constructing [invisibility cloaks](https://books.google.com/books?id=oLbtAwAAQBAJ&pg=PA15&lpg=PA15&dq=invisibility+cloak+surface+plasmon+polariton&source=bl&ots=ZtD5xR-rpI&sig=1JIM440SSQQ0LIa4ptktURR7wfI&hl=en&sa=X&ved=0ahUKEwjc-N3CpbnKAhXI1R4KHX6oBz0Q6AEIIjAA#v=onepage&q=invisibility%20cloak%20surface%20plasmon%20polariton&f=false) to designing [optical data storages](http://www.nature.com/nature/journal/v424/n6950/full/nature01937.html).
 
-The next question is how does SPP gives us a control over photons? Basically when a beam of light falls on a metal-dielectric interface we can choose parameters of the system (inclination angle, light source, properties of metal/dielectric) such that the entire falling beam transforms into SPP. Next we can change the profile of surface on which the beam falls (create a relief grating), or change internal properties of a material (create impedance grating). In this project we follow the second option.
+The next question is how does SPP allow to control the photons? The story is the following. When a beam of light falls on a metal-dielectric interface, parameters of the system (inclination angle, light source, properties of metal/dielectric) can be chosen in a way that the falling beam transforms into SPP. Next by varying the profile of surface (relief grating) or by changing internal properties of the material (impedance grating) it is possible to re-radiate this SPP into several beams in the controlled way. In this project we follow the second option.
 
-WRITE MORE HERE
+## Geometry of the problem
+
+The geometry of the problem is presented on the following picture.
+
+![Geometry of the problem. The surface plasmon polariton resonance](https://github.com/g3n1uss/OpticalImpedanceDeMultiplexerSPP/blob/master/pictures/isol_res_1.eps)
+
+
