@@ -20,6 +20,8 @@ The next question is how does SPP allow to control the photons? The story is the
 
 The geometry of the problem is presented on the following picture.
 
-![Geometry of the problem. The surface plasmon polariton resonance](https://github.com/g3n1uss/OpticalImpedanceDeMultiplexerSPP/blob/master/pictures/isol_res_1.eps)
+![Geometry](https://github.com/g3n1uss/OpticalImpedanceDeMultiplexerSPP/blob/master/pictures/isol_res_1.png)
 
+The incident wave `k` falls at the angle `theta` on the impedance grating with a reciprocal lattice vector `g`. The surface plasmon polariton will be excited if `k_t+r g=q_{SPP}~k`. If it happens we observe the SPP 
+resonance. Next one can totally suppress the reflection and then re-emit the wave on the other side of a film (invisibility clock :)) or re-radiate SPP on the same side while controlling each of the diffracted spectra. 
 
