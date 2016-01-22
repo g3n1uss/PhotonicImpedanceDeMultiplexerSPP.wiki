@@ -8,7 +8,7 @@ In this project we design the optical [demultiplexer](https://en.wikipedia.org/w
 
 You might say :"Wait, but we already have many electronic plexors, why do we need a new one?" The answer is the following. All electronic devices (as it is obvious from the adjective) use electrons as carries, which is associated with huge [heat losses](https://en.wikipedia.org/wiki/Joule_heating). On the other hand, if we manage to replace electrons with photons, it would result in eliminating all these heat losses. Sounds so simple, then why do we still use all this "old" electronics? Well, photons do not interact with each other, so it is difficult to control them. And that is why we need some kind of mediator allowing us to gain control over electrons.
 
-By the way, the whole idea of using photons instead of electrons is more-less unified in the task of building [an optical computer](https://en.wikipedia.org/wiki/Optical_computing), which would drastically speed up all the computations.
+By the way, the whole idea of using photons instead of electrons is more-less unified in the task of building an [optical computer](https://en.wikipedia.org/wiki/Optical_computing), which would drastically speed up all the computations.
 
 ### What is SPP? Why do we need it?
 
@@ -16,15 +16,18 @@ Now let's return to the question of gaining control over photons.  One of possib
 
 The next question is how does SPP allow to control the photons? The story is the following. When a beam of light falls on a metal-dielectric interface, parameters of the system (inclination angle, light source, properties of metal/dielectric) can be chosen in a way that the falling beam transforms into SPP. Next by varying the profile of surface (relief grating) or by changing internal properties of the material (impedance grating) it is possible to re-radiate this SPP into several beams in the controlled way. In this project we follow the second option.
 
-## Geometry of the problem
+## Geometry of the problem. Diffraction? - Yes.
 
 The geometry of the problem is presented on the following picture.
 
 ![Geometry](https://github.com/g3n1uss/OpticalImpedanceDeMultiplexerSPP/blob/master/pictures/isol_res_1.png)
 
 The incident wave `k` falls at the angle `theta` on the impedance grating with a reciprocal lattice vector `g`. The surface plasmon polariton will be excited if `k_t+r g=q_{SPP}~k`. If it happens we observe the SPP 
-resonance. Next one can totally suppress the reflection and then re-emit the wave on the other side of a film (invisibility clock :)) or re-radiate SPP on the same side while controlling each of the diffracted spectra. 
+resonance. Next one can totally suppress the reflection and then re-emit the wave on the other side of a film (invisibility clock :)) or re-radiate SPP on the same side while controlling each of the diffracted spectra. On the picture we see the resonance in 1st order, but depending on the parameters of incident wave and properties of the metal surface one can get the resonance in any order. For example, the resonance in -3rd order is shown on the next picture.
 
-If you think that this is diffraction, you are right, but not a simple regular one - the resonance diffraction. This one has its own theory and rules. Finding the diffracted spectra while knowing the incoming one is the standard diffraction problem. On the other hand, we want to find the properties of the surface (impedance grating) realizing a given energy distribution in outgoing waves. This is called the inverse diffraction problem, so yes the whole project is basically solving the inverse resonance diffraction problem.
+![Resonance in `-3`rd order](https://github.com/g3n1uss/PhotonicImpedanceDeMultiplexerSPP/blob/master/pictures/isol_res_-3.png)
 
-WRITE MORE
+
+If you think that it is all about diffraction, you are right, but not a regular one - the **resonance diffraction**. This one has its own theory and rules. Finding the diffracted spectra while knowing the incoming one is the standard diffraction problem. On the other hand, we want to find the properties of the surface (impedance grating) realizing a given energy distribution in outgoing waves. This is called the inverse diffraction problem, so yes the whole project is basically solving the inverse resonance diffraction problem.
+
+But it is kind of diffraction on steroids: first of all, we solve the inverse resonance diffraction problem, which gives an approximate solution, impedance grating `xi^0` as a function of outgoing energy fluxes `s_n`. Second, we construct a functional, which would have a minimum at the point, where the problem has exact solution, finally we minimize the functional and obtain the desired grating `xi^f` that realize the desired distribution between outgoing energy fluxes.
