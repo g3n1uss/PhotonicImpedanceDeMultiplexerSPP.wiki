@@ -39,7 +39,7 @@ The incident wave with a wave vector `k` falls at the angle `theta` on the imped
 
 If you think that it is all about diffraction, you are right, but not a regular one - the **resonance diffraction**. This one has its own theory and rules. Finding the diffracted spectra while knowing the incoming one is the standard diffraction problem. On the other hand, we want to find properties of the surface (impedance grating) realizing a given energy distribution between outgoing waves. This is called the inverse diffraction problem, so yes the whole project is basically solving the inverse resonance diffraction problem.
 
-# Technical details. Programming
+# Technical details. Programming. Math (no)
 
 ## Just a simple diffraction? Not really? Algorithm.
 
