@@ -12,6 +12,8 @@ You might say :"Wait, but we already have many electronic plexors, why do we nee
 
 By the way, the whole idea of using photons instead of electrons is more-less unified in the task of building an [optical computer](https://en.wikipedia.org/wiki/Optical_computing), which would drastically speed up all the computations. Some recent news related to the topic can be found [here](http://news.mit.edu/topic/optical-computing).
 
+![Optical computer](http://www.wired.com/images_blogs/gadgetlab/2010/02/germanium-laser.jpg)
+
 # Technical details. Physics
 
 ### What is SPP? Why do we need it?
