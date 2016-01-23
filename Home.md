@@ -32,8 +32,7 @@ The geometry of the problem is presented on the following picture.
 
 ![Geometry](https://github.com/g3n1uss/OpticalImpedanceDeMultiplexerSPP/blob/master/pictures/isol_res_1.png)
 
-The incident wave `k` falls at the angle `theta` on the impedance grating with a reciprocal lattice vector `g`. The surface plasmon polariton will be excited if `k_t+r g=q_{SPP}~k`. If it happens we observe the SPP 
-resonance. Next one can totally suppress the reflection and then re-emit the wave on the other side of a film (invisibility clock :)) or re-radiate SPP on the same side while controlling each of the diffracted spectra. On the picture we see the resonance in 1st order, but depending on the parameters of incident wave and properties of the metal surface one can get the resonance in any order. For example, the resonance in -3rd order is shown on the next picture.
+The incident wave with a wave vector `k` falls at the angle `theta` on the impedance grating with a reciprocal lattice vector `g`. The surface plasmon polariton will be excited if `k_t+r g=q_{SPP}~k`. If it happens we observe the SPP resonance. Next, one can totally suppress the reflection and then re-emit the wave on the other side of a film (invisibility clock :)) or re-radiate SPP on the same side while controlling energy of every diffracted spectra. On the above picture we see the resonance in 1st order, but depending on the parameters of incident wave and properties of the metal surface one can get the resonance in any order. For example, the resonance in -3rd order is shown on the following picture.
 
 ![Resonance in `-3`rd order](https://github.com/g3n1uss/PhotonicImpedanceDeMultiplexerSPP/blob/master/pictures/isol_res_-3.png)
 
