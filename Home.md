@@ -10,6 +10,8 @@ You might say :"Wait, but we already have many electronic plexors, why do we nee
 
 By the way, the whole idea of using photons instead of electrons is more-less unified in the task of building an [optical computer](https://en.wikipedia.org/wiki/Optical_computing), which would drastically speed up all the computations.
 
+# Technical details. Physics
+
 ### What is SPP? Why do we need it?
 
 Now let's return to the question of gaining control over the photons.  One of possible candidates to do so are so-called [Surface Plasmon Polaritons](https://en.wikipedia.org/wiki/Surface_plasmon_polariton). These are the waves propagating along metal-insulator interface. The range of possible applications is huge - from constructing [invisibility cloaks](https://books.google.com/books?id=oLbtAwAAQBAJ&pg=PA15&lpg=PA15&dq=invisibility+cloak+surface+plasmon+polariton&source=bl&ots=ZtD5xR-rpI&sig=1JIM440SSQQ0LIa4ptktURR7wfI&hl=en&sa=X&ved=0ahUKEwjc-N3CpbnKAhXI1R4KHX6oBz0Q6AEIIjAA#v=onepage&q=invisibility%20cloak%20surface%20plasmon%20polariton&f=false) to designing [optical data storages](http://www.nature.com/nature/journal/v424/n6950/full/nature01937.html).
@@ -29,6 +31,8 @@ resonance. Next one can totally suppress the reflection and then re-emit the wav
 
 
 If you think that it is all about diffraction, you are right, but not a regular one - the **resonance diffraction**. This one has its own theory and rules. Finding the diffracted spectra while knowing the incoming one is the standard diffraction problem. On the other hand, we want to find properties of the surface (impedance grating) realizing a given energy distribution between outgoing waves. This is called the inverse diffraction problem, so yes the whole project is basically solving the inverse resonance diffraction problem.
+
+# Technical details. Programming
 
 ## Just a simple diffraction? Not really? Algorithm.
 
