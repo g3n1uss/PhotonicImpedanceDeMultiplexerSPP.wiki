@@ -6,7 +6,7 @@ Welcome to the PhotonicDeMultiplexerSPP wiki!
 
 In this project we design the optical [demultiplexer](https://en.wikipedia.org/wiki/Multiplexer), device that takes a single light beam as input, splits it in several (known number of) beams each having some specific (desired) energy. The multiplexer solves the inverse, much easier problem - it takes many beams, sum them up into a single outgoing beam.
 
-![Demultiplexer](pictures/demultiplexer.jpg)
+![Demultiplexer](../blob/master/pictures/demultiplexer.jpg)
 
 You might say :"Wait, but we already have many electronic multiplexors, why do we need a new one?" The answer is the following. All electronic devices (as it is obvious from the adjective) use electrons as carries, which is associated with huge [heat losses](https://en.wikipedia.org/wiki/Joule_heating). On the other hand, if we manage to replace electrons with photons, it would result in eliminating all these heat losses. Sounds so simple, but then why do we still use all this "old" electronics? Well, photons do not interact with each other, so it is difficult to control them. And that is why we need some kind of mediator allowing to gain control over the photons.
 
