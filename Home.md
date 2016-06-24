@@ -6,7 +6,7 @@ Welcome to the PhotonicDeMultiplexerSPP wiki!
 
 In this project we design the optical [demultiplexer](https://en.wikipedia.org/wiki/Multiplexer), device that takes a single light beam as input, splits it in several (known number of) beams each having some specific (desired) energy. The multiplexer solves the inverse, much easier problem - it takes many beams, sum them up into a single outgoing beam.
 
-![Demultiplexer](https://github.com/g3n1uss/PhotonicImpedanceDeMultiplexerSPP/blob/master/pictures/demultiplexer.jpg)
+![Demultiplexer](/blob/master/pictures/demultiplexer.jpg)
 
 You might say :"Wait, but we already have many electronic plexors, why do we need a new one?" The answer is the following. All electronic devices (as it is obvious from the adjective) use electrons as carries, which is associated with huge [heat losses](https://en.wikipedia.org/wiki/Joule_heating). On the other hand, if we manage to replace electrons with photons, it would result in eliminating all these heat losses. Sounds so simple, but then why do we still use all this "old" electronics? Well, photons do not interact with each other, so it is difficult to control them. And that is why we need some kind of mediator allowing to gain control over the photons.
 
@@ -30,17 +30,17 @@ The next question is how exactly does SPP allow to control the photons? The stor
 
 The geometry of the problem is presented on the following picture.
 
-![Geometry](https://github.com/g3n1uss/OpticalImpedanceDeMultiplexerSPP/blob/master/pictures/isol_res_1.png)
+![Geometry](/blob/master/pictures/isol_res_1.png)
 
 The incident wave with a wave vector `k` falls at the angle `theta` on the impedance grating with a reciprocal lattice vector `g`. The surface plasmon polariton will be excited if `k_t+r g=q_{SPP}~k`. If it happens we observe the SPP resonance. Next, one can totally suppress the reflection and then re-emit the wave on the other side of a film (invisibility clock :)) or re-radiate SPP on the same side while controlling energy of every diffracted spectra. On the above picture we see the resonance in 1st order, but depending on the parameters of incident wave and properties of the metal surface one can get the resonance in any order. For example, the resonance in -3rd order is shown on the following picture.
 
-![Resonance in `-3`rd order](https://github.com/g3n1uss/PhotonicImpedanceDeMultiplexerSPP/blob/master/pictures/isol_res_-3.png)
+![Resonance in `-3`rd order](/blob/master/pictures/isol_res_-3.png)
 
 
 If you think that it is all about diffraction, you are right, but not a regular one - the **resonance diffraction**. This one has its own theory and rules. Finding the diffracted spectra while knowing the incoming one is the standard diffraction problem. On the other hand, we want to find properties of the surface (impedance grating) realizing a given energy distribution between outgoing waves. This is called the inverse diffraction problem, so yes the whole project is basically solving the inverse resonance diffraction problem.
 
-# Technical details. Programming. Math (no)
+# Technical details.
 
-## Just a simple diffraction? Not really? Algorithm.
+## Just a simple diffraction? - Not really. Algorithm.
 
 The idea of this project is implementing kind of diffraction on steroids: first of all, we solve the inverse resonance diffraction problem, which gives an approximate solution, impedance grating `xi^0` as a function of outgoing energy fluxes `s_n`. This is a well-defined mathematical problem and its solutions involves several pages of complex analysis and linear algebra. Second, we construct a functional, which would have a minimum at the point, where the problem has the exact solution. Finally, we minimize the functional and obtain the desired grating `xi^f` that realizes the desired distribution of energy between outgoing waves.
